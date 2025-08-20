@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Symptom Flow</title>
+  <link rel="stylesheet" href="index.css">
+  
+</head>
+<body>
+  <h1>Symptom Flow</h1>
+  <div class="main-container">
+    <div class="card-con">
+      <label>How are you feeling right now?</label>
+      <div class="emoji-row" id="emojiRow">
+        <span class="emoji" data-level="1">😌</span>
+        <span class="emoji" data-level="2">😕</span>
+        <span class="emoji" data-level="3">😣</span>
+        <span class="emoji" data-level="4">😫</span>
+        <span class="emoji" data-level="5">😵</span>
+      </div>
+    </div>
+
+    <div class="card-con">
+      <label>Describe your day in one sentence: </label>
+      <textarea id="dayMsg" rows="3" placeholder="E.g., I felt dizzy during class..."></textarea>
+    </div>
+
+    <div>
+      <button onclick="sumbit()">Sumbit</button>
+    </div>
+
+    <div class="entries-items" id="details"></div>
+    <button class="clear-btn" onclick="clearAllEntries()">Clear All Entries</button>
+  </div>
+    <script src="index.js"></script>
+</body>
+</html>
